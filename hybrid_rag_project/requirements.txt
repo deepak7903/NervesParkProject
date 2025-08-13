@@ -1,0 +1,15 @@
+streamlit
+langchain
+chromadb
+openai
+sentence-transformers
+spacy
+neo4j
+pandas
+numpy
+networkx
+pyvis
+python-dotenv
+fuzzywuzzy
+tqdm
+tiktoken
